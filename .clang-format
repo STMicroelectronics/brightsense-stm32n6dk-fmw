@@ -1,0 +1,14 @@
+# tested with clang-format 17
+# doc: https://clang.llvm.org/docs/ClangFormatStyleOptions.html
+---
+Language: Cpp
+BasedOnStyle: LLVM
+AlignConsecutiveMacros: Consecutive
+AlignEscapedNewlines: Left
+AllowShortEnumsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+ColumnLimit: 120
+Cpp11BracedListStyle: false
+IndentWidth: 4
+LineEnding: LF
+InsertBraces: true # MISRA-C:2012 r15.6

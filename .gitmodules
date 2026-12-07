@@ -1,0 +1,21 @@
+[submodule "drivers/img-sensor"]
+	path = drivers/img-sensor
+	url = https://github.com/STMicroelectronics/mcu-img-sensor.git
+[submodule "drivers/vd56g3"]
+	path = drivers/vd56g3
+	url = https://github.com/STMicroelectronics/vd56g3-mcu-driver.git
+[submodule "drivers/vd1943"]
+	path = drivers/vd1943
+	url = https://github.com/STMicroelectronics/vd1943-mcu-driver.git
+[submodule "drivers/vd55g1"]
+	path = drivers/vd55g1
+	url = https://github.com/STMicroelectronics/vd55g1-mcu-driver.git
+[submodule "lib/stm32-mw-isp"]
+	path = lib/stm32-mw-isp
+	url = https://github.com/STMicroelectronics/stm32-mw-isp.git
+[submodule "lib/stm32-aps256"]
+	path = lib/stm32-aps256
+	url = https://github.com/STMicroelectronics/stm32-aps256.git
+[submodule "lib/stm32-mw-usb-device"]
+	path = lib/stm32-mw-usb-device
+	url = https://github.com/STMicroelectronics/stm32-mw-usb-device.git
